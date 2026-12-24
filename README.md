@@ -11,7 +11,8 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/binigami"><img src="https://img.shields.io/badge/PORTFOLIO-COMING%20SOON-FF4D1C?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
+  <a href="https://binigami.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-BINIGAMI.VERCEL.APP-FF4D1C?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/binigami"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
   <a href="mailto:bilallatif1357@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
   <a href="https://github.com/binigami"><img src="https://img.shields.io/badge/GITHUB-@BINIGAMI-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" /></a>
 </div>
