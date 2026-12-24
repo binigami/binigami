@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-terminal.svg" alt="Muhammad Bilal System Info" width="100%" />
+  <img src="./assets/hero-terminal.gif" alt="Muhammad Bilal System Info" width="100%" />
 </div>
 
 <br/>
@@ -21,7 +21,7 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="./assets/portrait-matrix.svg" alt="Muhammad Bilal Halftone Portrait" width="100%" />
+      <img src="./assets/portrait-dither.png" alt="Muhammad Bilal 1-Bit Portrait" width="100%" />
     </td>
     <td width="62%" valign="top">
       <h3>This is me</h3>
