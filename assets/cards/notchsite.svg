@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 144" width="430" height="144">
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #58a6ff; font-size: 16px; font-weight: 600; }
+    .d { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; font-size: 12.5px; }
+    .m { font-family: 'SFMono-Regular', Consolas, monospace; fill: #8b949e; font-size: 11px; }
+    .b { font-family: 'SFMono-Regular', Consolas, monospace; fill: #3fb950; font-size: 10px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="428" height="142" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="20" y="34" class="t">notch-site</text>
+  <rect x="330" y="18" width="80" height="20" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="370" y="31.5" text-anchor="middle" class="b">SHOWCASE</text>
+  <text x="20" y="62" class="d">Fast static product landing site &amp; skins/widgets hub</text>
+  <text x="20" y="80" class="d">built with Astro islands, GSAP scroll motion &amp; Lenis.</text>
+  <circle cx="25" cy="118" r="5.5" fill="#3178c6"/>
+  <text x="37" y="122" class="m">TypeScript</text>
+  <text x="410" y="122" text-anchor="end" class="m">Astro · React · Tailwind v4 · GSAP</text>
+</svg>

@@ -1,0 +1,91 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390">
+  <style>
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .k { fill: #8b949e; font-size: 11.5px; }
+    .v { fill: #e6edf3; font-size: 11.5px; font-weight: 500; }
+    .accent { fill: #ff4d1c; font-size: 11.5px; font-weight: 600; }
+    .hdr { fill: #38bdf8; font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; }
+    .dim { fill: #6e7681; font-size: 10px; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes scan { 0% { transform: translateY(0px); } 100% { transform: translateY(210px); } }
+    .live-dot { animation: pulse 2s ease-in-out infinite; }
+    .scanline { animation: scan 5s linear infinite; }
+  </style>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#21262d"/>
+    </pattern>
+    <radialGradient id="emberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff4d1c" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090c10" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="mapClip">
+      <rect x="30" y="92" width="296" height="240" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Window -->
+  <rect x="1" y="1" width="898" height="388" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Traffic Lights & Window Title -->
+  <circle cx="22" cy="19" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="19" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="19" r="5.5" fill="#27c93f"/>
+  <text x="450" y="23" text-anchor="middle" class="mono dim" font-size="11.5">profile.sh --live</text>
+
+  <!-- Left Panel: VISUAL.MAP -->
+  <rect x="18" y="54" width="320" height="318" rx="8" fill="#090c10" stroke="#21262d"/>
+  <text x="32" y="75" class="mono hdr">VISUAL.MAP</text>
+  <text x="324" y="75" text-anchor="end" class="mono dim">320x318 // 1-BIT</text>
+  <line x1="30" y1="86" x2="326" y2="86" stroke="#161b22"/>
+
+  <!-- Visual Matrix Backdrop -->
+  <g clip-path="url(#mapClip)">
+    <rect x="30" y="92" width="296" height="240" fill="url(#dots)"/>
+    <circle cx="178" cy="212" r="105" fill="url(#emberGlow)"/>
+    <!-- Architectural Reticle & Node Emblem (replaceable with halftone headshot) -->
+    <circle cx="178" cy="212" r="76" fill="none" stroke="#30363d" stroke-dasharray="4 4"/>
+    <circle cx="178" cy="212" r="52" fill="none" stroke="#ff4d1c" stroke-opacity="0.45" stroke-width="1.2"/>
+    <polygon points="178,150 232,181 232,243 178,274 124,243 124,181" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <polygon points="178,172 212,192 212,232 178,252 144,232 144,192" fill="#0d1117" fill-opacity="0.85" stroke="#ff4d1c" stroke-width="1.4"/>
+    <text x="178" y="218" text-anchor="middle" class="mono" fill="#f0f6fc" font-size="22" font-weight="700" letter-spacing="3">MB.</text>
+    <!-- Corner Ticks -->
+    <path d="M42 114 V104 H52 M304 104 H314 V114 M42 310 V320 H52 M304 320 H314 V310" fill="none" stroke="#30363d" stroke-width="1.5"/>
+    <!-- Subtle Scan Line -->
+    <rect class="scanline" x="30" y="92" width="296" height="2" fill="#ff4d1c" fill-opacity="0.22"/>
+  </g>
+  <line x1="30" y1="340" x2="326" y2="340" stroke="#161b22"/>
+  <text x="32" y="359" class="mono dim">SYS.ARCH // LOCAL-FIRST</text>
+  <text x="324" y="359" text-anchor="end" class="mono" fill="#ff4d1c" font-size="10">READY</text>
+
+  <!-- Right Panel: SYSTEM.INFO -->
+  <rect x="354" y="54" width="528" height="318" rx="8" fill="#090c10" stroke="#21262d"/>
+  <text x="372" y="75" class="mono hdr">SYSTEM.INFO</text>
+  <circle class="live-dot" cx="766" cy="71" r="3.5" fill="#ff4d1c"/>
+  <text x="775" y="75" class="mono" fill="#ff4d1c" font-size="10" font-weight="700">LIVE</text>
+  <rect x="808" y="61" width="60" height="20" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="838" y="74.5" text-anchor="middle" class="mono" fill="#38bdf8" font-size="10">@binigami</text>
+  <line x1="370" y1="86" x2="868" y2="86" stroke="#161b22"/>
+
+  <!-- Telemetry Rows -->
+  <g class="mono">
+    <text x="372" y="111" class="k">Subject</text>     <text x="866" y="111" text-anchor="end" class="v">Muhammad Bilal</text>
+    <text x="372" y="131" class="k">Role</text>        <text x="866" y="131" text-anchor="end" class="v">Systems, Full-Stack &amp; AI Product Builder</text>
+    <text x="372" y="151" class="k">Origin</text>      <text x="866" y="151" text-anchor="end" class="v">Lahore, Pakistan</text>
+    <text x="372" y="171" class="k">Education</text>   <text x="866" y="171" text-anchor="end" class="v">BSCS @ ITU Lahore (Semester 3)</text>
+    <text x="372" y="191" class="k">Highlight</text>   <text x="866" y="191" text-anchor="end" class="accent">1st Place — XR Hackathon 3.0 (ASL Vision)</text>
+    <text x="372" y="211" class="k">Status</text>      <text x="866" y="211" text-anchor="end" class="v">Building · Architecting · Shipping</text>
+    <text x="372" y="231" class="k">Core.Lang</text>   <text x="866" y="231" text-anchor="end" class="v">C++ · Python · Rust · Kotlin · TypeScript</text>
+    <text x="372" y="251" class="k">Core.Web</text>    <text x="866" y="251" text-anchor="end" class="v">Astro · React · Tailwind v4 · GSAP</text>
+    <text x="372" y="271" class="k">Core.AI</text>     <text x="866" y="271" text-anchor="end" class="v">Multi-LLM Failover · Ollama · OpenCV · PyTorch</text>
+    <text x="372" y="291" class="k">Core.Infra</text>  <text x="866" y="291" text-anchor="end" class="v">Linux · Nginx + TLS · Docker · SQLite FTS5</text>
+    <text x="372" y="311" class="k">Grid.Mail</text>   <text x="866" y="311" text-anchor="end" class="v">bilallatif1357@gmail.com</text>
+  </g>
+
+  <line x1="370" y1="336" x2="868" y2="336" stroke="#161b22"/>
+  <circle class="live-dot" cx="376" cy="355" r="3" fill="#3fb950"/>
+  <text x="386" y="359" class="mono" fill="#3fb950" font-size="10">ALL SYSTEMS NOMINAL</text>
+  <text x="866" y="359" text-anchor="end" class="mono dim">UTC+5 · ASIA/KARACHI</text>
+</svg>
