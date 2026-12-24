@@ -18,20 +18,30 @@
 
 <br/>
 
----
+<table>
+  <tr>
+    <td width="38%" align="center" valign="middle">
+      <img src="./assets/portrait-matrix.svg" alt="Muhammad Bilal Halftone Portrait" width="100%" />
+    </td>
+    <td width="62%" valign="top">
+      <h3>This is me</h3>
+      <p>
+        I'm <b>Muhammad Bilal</b>, a Computer Science undergraduate at <b>Information Technology University (ITU), Lahore</b> building fast, local-first desktop software, cross-device bridges, and resilient AI systems engineered for real hardware budgets.
+      </p>
+      <ul>
+        <li><a href="https://github.com/binigami/START-UP"><b>START-UP</b></a> — Rust/Tauri + React/TypeScript living desktop HUD with 3-tier PC↔Android transport failover (Wi-Fi / USB-ADB / Bluetooth RFCOMM), AES-256-GCM pairing, and desktop widgets.</li>
+        <li><a href="https://github.com/binigami/B.H.A.R.V.I.S"><b>B.H.A.R.V.I.S.</b></a> — 24/7 local Windows 11 voice assistant with wake-word barge-in, Urdu/English code-switching STT/TTS, 5-tier free LLM waterfall routing, SQLite Knowledge Graph, and Screenpipe OCR recall.</li>
+        <li><b>XR Hackathon 3.0 (1st Place)</b> — Architected a real-time American Sign Language (ASL) vision ensemble pairing <code>EfficientNetV2-S</code> and <code>MobileNetV2</code>.</li>
+        <li><a href="https://github.com/binigami/notch-site"><b>notch-site</b></a> — Static product showcase and skins/widgets hub built with Astro islands, Tailwind CSS v4, GSAP, and Lenis.</li>
+      </ul>
+      <p>
+        <i>I don't like bloated software. I don't like brittle cloud lock-in. Most of what I build is an attempt to fix both.</i>
+      </p>
+    </td>
+  </tr>
+</table>
 
-### This is me
-
-I'm **Muhammad Bilal**, a Computer Science undergraduate at **Information Technology University (ITU), Lahore** building fast, local-first desktop software, cross-device bridges, and resilient AI systems engineered for real hardware budgets.
-
-* **Windows + Android Continuity Suite (`START-UP`)** — Rust/Tauri + React/TypeScript living desktop HUD with 3-tier PC↔Android transport failover (Wi-Fi / USB-ADB / Bluetooth RFCOMM), AES-256-GCM pairing, and desktop widgets.
-* **B.H.A.R.V.I.S.** — 24/7 local Windows 11 voice assistant with wake-word barge-in, Urdu/English code-switching STT/TTS, 5-tier free LLM waterfall routing, SQLite Knowledge Graph, and Screenpipe OCR recall.
-* **XR Hackathon 3.0 (1st Place)** — Architected a real-time American Sign Language (ASL) vision ensemble pairing `EfficientNetV2-S` and `MobileNetV2`.
-* **Infrastructure & Systems (`CN-Project01`)** — Three-tier containerized web stack deployed across isolated headless Ubuntu Server VMs with Nginx + TLS, UFW firewalls, and Docker Compose.
-
-*I don't like bloated software. I don't like brittle cloud lock-in. Most of what I build is an attempt to fix both.*
-
----
+<br/>
 
 <div align="center">
   <h3>my core stack</h3>
